@@ -1,11 +1,11 @@
 -- phpMyAdmin SQL Dump
--- version 5.1.3
+-- version 5.2.1
 -- https://www.phpmyadmin.net/
 --
--- Host: localhost
--- Tempo de geração: 06-Nov-2026 às 11:38
--- Versão do servidor: 5.7.36
--- versão do PHP: 8.1.3
+-- Host: 127.0.0.1
+-- Tempo de geração: 01/12/2026 às 13:36
+-- Versão do servidor: 10.4.32-MariaDB
+-- Versão do PHP: 8.2.12
 
 SET SQL_MODE = "NO_AUTO_VALUE_ON_ZERO";
 START TRANSACTION;
@@ -20,27 +20,38 @@ SET time_zone = "+00:00";
 --
 -- Banco de dados: `tb_contato`
 --
-CREATE DATABASE IF NOT EXISTS `tb_contato` DEFAULT CHARACTER SET utf8 COLLATE utf8_general_ci;
-USE `tb_contato`;
 
 -- --------------------------------------------------------
 
 --
--- Estrutura da tabela `tb_contato`
+-- Estrutura para tabela `tb_contato`
 --
 
 CREATE TABLE `tb_contato` (
+  `cd_contato` int(11) NOT NULL,
   `nm_nome` varchar(40) DEFAULT NULL,
   `ds_email` varchar(200) DEFAULT NULL
-) ENGINE=InnoDB DEFAULT CHARSET=utf8;
+) ENGINE=InnoDB DEFAULT CHARSET=utf8 COLLATE=utf8_general_ci;
 
 --
--- Extraindo dados da tabela `tb_contato`
+-- Índices para tabelas despejadas
 --
 
-INSERT INTO `tb_contato` (`nm_nome`, `ds_email`) VALUES
-(NULL, NULL),
-('dfhhtdsrhea', 'srthrdfg@cm');
+--
+-- Índices de tabela `tb_contato`
+--
+ALTER TABLE `tb_contato`
+  ADD PRIMARY KEY (`cd_contato`);
+
+--
+-- AUTO_INCREMENT para tabelas despejadas
+--
+
+--
+-- AUTO_INCREMENT de tabela `tb_contato`
+--
+ALTER TABLE `tb_contato`
+  MODIFY `cd_contato` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=10;
 COMMIT;
 
 /*!40101 SET CHARACTER_SET_CLIENT=@OLD_CHARACTER_SET_CLIENT */;
